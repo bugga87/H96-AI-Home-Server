@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local secrets and firmware
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.credentials.toml
+id_ed25519
+id_rsa
+*.img
+*.img.xz
+*.bin
+*.dump
+backups/
+private/
+logs/
