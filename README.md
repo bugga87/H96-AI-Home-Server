@@ -20,3 +20,6 @@ Experimental ARM64 home server for H96 Max M9 (RK3576, target 4/64 GB revision),
 - [Recovery](recovery/README.md)
 
 Do not flash eMMC until board compatibility and recovery are established. Never commit credentials or private backups. Project-owned components use GPL-3.0; third-party components retain their original licenses. No production image is available yet.
+
+## Management application
+[English specification](docs/en/management.md) | [Русский](docs/ru/management.md)
