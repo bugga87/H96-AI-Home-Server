@@ -1,0 +1,13 @@
+# Optional local monitoring service. Set explicit LAN address and image tag.
+services:
+  uptime-kuma:
+    image: "louislam/uptime-kuma:${KUMA_TAG:?Set KUMA_TAG}"
+    profiles: ["monitor"]
+    ports:
+      - "${LAN_IP:-127.0.0.1}:3001:3001"
+    volumes:
+      - kuma-data:/app/data
+    restart: unless-stopped
+    mem_limit: 512m
+volumes:
+  kuma-data:
