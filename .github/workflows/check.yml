@@ -1,0 +1,19 @@
+name: Repository checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bash syntax
+        run: |
+          for f in scripts/*.sh; do bash -n "$f"; done
+      - name: Bilingual documentation
+        run: |
+          diff <(cd docs/en && find . -type f | sort) <(cd docs/ru && find . -type f | sort)
+      - name: Python tests
+        run: python3 -m unittest discover -s tests -v
