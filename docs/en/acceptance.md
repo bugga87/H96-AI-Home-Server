@@ -8,12 +8,15 @@ From the repository root on the target:
 ```bash
 bash scripts/preflight.sh
 bash scripts/diagnose.sh
+bash scripts/check-network.sh
 bash scripts/check-media.sh
 bash scripts/check-npu.sh
 ```
 Record board revision, image source and SHA-256, kernel release, available RAM/storage, Ethernet interface, temperature sensor readings and whether devices are detected. Detection alone does not demonstrate acceleration. Review output before publishing: remove addresses, serial numbers and other private identifiers.
 
 ## Stage B — headless operation
+See [wired Ethernet troubleshooting](tools.md#wired-ethernet-troubleshooting) for cable, router port and DHCP checks.
+
 | Test | Acceptance criterion |
 |---|---|
 | Network | Wired connection obtains a valid LAN configuration; address can be located in the router's DHCP leases. |
