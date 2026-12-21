@@ -8,3 +8,5 @@
 - [ ] Add optional AI API and CPU/NPU tests.
 - [ ] Validate load, cooling, recovery and updates.
 - [ ] Release a reproducible image with RU/EN instructions and license inventory.
+
+- [ ] Develop bilingual management PWA for desktop and mobile.
