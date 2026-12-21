@@ -24,6 +24,7 @@ Experimental headless ARM64 home server for H96 Max M9 (RK3576, target 4/64 GB r
 | Management application | [Specification](docs/en/management.md) | [Спецификация](docs/ru/management.md) |
 | Roadmap | [Plan](docs/en/roadmap.md) | [План](docs/ru/roadmap.md) |
 | External research | [Register](docs/en/research.md) | [Каталог](docs/ru/research.md) |
+| Third-party components | [Manifest](docs/en/components.md) | [Каталог](docs/ru/components.md) |
 
 ## Repository layout
 - [firmware/](firmware/README.md) — firmware sources and checksums.

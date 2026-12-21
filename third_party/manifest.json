@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-21",
+  "target": "H96 Max M9 RK3576 ARM64",
+  "assets": [
+    {
+      "id": "boot2deb-forky",
+      "version": "20261005-snapshot",
+      "filename": "h96-max-m9-forky.img.xz",
+      "sha256": "31c240678b3f8d8a630545bff752cfa0a8dcef4179065f56f26dccd0e06be6a2",
+      "url": "https://github.com/gregordinary/boot2deb/releases/download/20261005-snapshot/h96-max-m9-forky.img.xz",
+      "role": "firmware",
+      "upstream_license_label": "NOASSERTION",
+      "redistribution": "not_reviewed",
+      "hardware_validation": "pending",
+      "digest_source": "GitHub release asset digest, retrieved 2026-12-21"
+    },
+    {
+      "id": "boot2deb-media",
+      "version": "20261005-snapshot",
+      "filename": "h96-max-m9-media-accel.img.xz",
+      "sha256": "7bd02b2073ce5dbd4e9495ac927a663f1f445df3b619bc19fe9a862f3bb96b2b",
+      "url": "https://github.com/gregordinary/boot2deb/releases/download/20261005-snapshot/h96-max-m9-media-accel.img.xz",
+      "role": "firmware",
+      "upstream_license_label": "NOASSERTION",
+      "redistribution": "not_reviewed",
+      "hardware_validation": "pending",
+      "digest_source": "GitHub release asset digest, retrieved 2026-12-21"
+    },
+    {
+      "id": "boot2deb-h96-loader",
+      "version": "20261005-snapshot",
+      "filename": "h96-max-m9-util-u-boot-rockchip-maskrom.bin",
+      "sha256": "4bdfe58bc8b0431345f3fed74b3c720907c0ce1fd36ce7dbcb0bb5a327cebc93",
+      "url": "https://github.com/gregordinary/boot2deb/releases/download/20261005-snapshot/h96-max-m9-util-u-boot-rockchip-maskrom.bin",
+      "role": "recovery",
+      "upstream_license_label": "NOASSERTION",
+      "redistribution": "not_reviewed",
+      "hardware_validation": "pending",
+      "digest_source": "GitHub release asset digest, retrieved 2026-12-21"
+    },
+    {
+      "id": "boot2deb-generic-loader",
+      "version": "20261005-snapshot",
+      "filename": "rk3576-generic-loader-u-boot-rockchip-maskrom.bin",
+      "sha256": "001e9ed7a11d5c78d7297eb121952fd48c9ef08a94ca8e90b781e3adee6cb102",
+      "url": "https://github.com/gregordinary/boot2deb/releases/download/20261005-snapshot/rk3576-generic-loader-u-boot-rockchip-maskrom.bin",
+      "role": "recovery",
+      "upstream_license_label": "NOASSERTION",
+      "redistribution": "not_reviewed",
+      "hardware_validation": "pending",
+      "digest_source": "GitHub release asset digest, retrieved 2026-12-21"
+    },
+    {
+      "id": "boot2deb-headers",
+      "version": "20261005-snapshot",
+      "filename": "linux-headers-7.2.9-1-h96-max-m9_7.2.9-1_arm64.deb",
+      "sha256": "6cc65eb603ee2463a5d0553f0f31ee93d1ae004a97e6bced7c12bb2578b512b4",
+      "url": "https://github.com/gregordinary/boot2deb/releases/download/20261005-snapshot/linux-headers-7.2.9-1-h96-max-m9_7.2.9-1_arm64.deb",
+      "role": "development",
+      "upstream_license_label": "NOASSERTION",
+      "redistribution": "not_reviewed",
+      "hardware_validation": "pending",
+      "digest_source": "GitHub release asset digest, retrieved 2026-12-21"
+    },
+    {
+      "id": "boot2deb-media-headers",
+      "version": "20261005-snapshot",
+      "filename": "linux-headers-7.2.9-1-h96-max-m9-media-accel-v4l2_7.2.9-1_arm64.deb",
+      "sha256": "a4e20cd1c29c91ae2d9788814d7cc1a3d47bc91dcc4d88b906e951996b371eb9",
+      "url": "https://github.com/gregordinary/boot2deb/releases/download/20261005-snapshot/linux-headers-7.2.9-1-h96-max-m9-media-accel-v4l2_7.2.9-1_arm64.deb",
+      "role": "development",
+      "upstream_license_label": "NOASSERTION",
+      "redistribution": "not_reviewed",
+      "hardware_validation": "pending",
+      "digest_source": "GitHub release asset digest, retrieved 2026-12-21"
+    },
+    {
+      "id": "torrserver",
+      "version": "MatriX.152",
+      "filename": "TorrServer-linux-arm64",
+      "sha256": "4c4de4e0a3f3ecf7ad1efe233cf0287043e35381f1caa8a225dfa89a46c4b7d9",
+      "url": "https://github.com/YouROK/TorrServer/releases/download/MatriX.152/TorrServer-linux-arm64",
+      "role": "media",
+      "upstream_license_label": "GPL-3.0",
+      "redistribution": "not_reviewed",
+      "hardware_validation": "pending",
+      "digest_source": "GitHub release asset digest, retrieved 2026-12-21"
+    },
+    {
+      "id": "adguardhome",
+      "version": "v1.0.2",
+      "filename": "AdGuardHome_linux_arm64.tar.gz",
+      "sha256": "811d8c8a0ef66cc2950b98b0becf62d2f065b0306d2d8b5fba4f60c763ea0835",
+      "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_arm64.tar.gz",
+      "role": "dns",
+      "upstream_license_label": "GPL-3.0",
+      "redistribution": "not_reviewed",
+      "hardware_validation": "pending",
+      "digest_source": "GitHub release asset digest, retrieved 2026-12-21"
+    }
+  ],
+  "pending": [
+    {
+      "id": "armbian",
+      "version": "26.11.0-trunk.137 / 7.3.5",
+      "source": "https://www.armbian.com/",
+      "filename": "Armbian_community_26.11.0-trunk.137_H96-max-m9_trixie_edge_7.3.5_minimal.img",
+      "reason": "Exact release URL, published digest and provenance not established; local image hash alone is insufficient.",
+      "upstream_license_label": "NOASSERTION"
+    },
+    {
+      "id": "uptime-kuma",
+      "version": "2.5.13",
+      "source": "https://github.com/louislam/uptime-kuma/releases/tag/2.5.13",
+      "reason": "ARM64 OCI manifest digest not yet verified; do not treat tag as immutable.",
+      "upstream_license_label": "MIT"
+    },
+    {
+      "id": "rknn-toolkit2",
+      "version": "v2.5.0",
+      "source": "https://github.com/airockchip/rknn-toolkit2/releases/tag/v2.5.0",
+      "reason": "Select matching runtime and driver ABI; vendor license and exact binary digest require review.",
+      "upstream_license_label": "LicenseRef-Rockchip-SDK"
+    },
+    {
+      "id": "rocket",
+      "version": "v18 proposal",
+      "source": "https://patchew.org/linux/cover.1795478392.git.gahing%40gahingwoo.com/",
+      "reason": "Pin accepted kernel commit, dependencies, patch licenses and matching Mesa version before importing.",
+      "upstream_license_label": "NOASSERTION"
+    }
+  ]
+}

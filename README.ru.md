@@ -24,6 +24,7 @@
 | Приложение управления | [Спецификация](docs/ru/management.md) | [Specification](docs/en/management.md) |
 | План развития | [План](docs/ru/roadmap.md) | [Plan](docs/en/roadmap.md) |
 | Внешние исследования | [Каталог](docs/ru/research.md) | [Register](docs/en/research.md) |
+| Сторонние компоненты | [Каталог](docs/ru/components.md) | [Manifest](docs/en/components.md) |
 
 ## Структура репозитория
 - [firmware/](firmware/README.md) — источники образов и контрольные суммы.
