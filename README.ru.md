@@ -23,6 +23,7 @@
 | Аппаратное ускорение | [Исследование](docs/ru/acceleration.md) | [Investigation](docs/en/acceleration.md) |
 | Приложение управления | [Спецификация](docs/ru/management.md) | [Specification](docs/en/management.md) |
 | План развития | [План](docs/ru/roadmap.md) | [Plan](docs/en/roadmap.md) |
+| Внешние исследования | [Каталог](docs/ru/research.md) | [Register](docs/en/research.md) |
 
 ## Структура репозитория
 - [firmware/](firmware/README.md) — источники образов и контрольные суммы.
