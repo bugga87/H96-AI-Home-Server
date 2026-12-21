@@ -1,0 +1,24 @@
+[Unit]
+Description=H96 TorrServer (experimental)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=h96-torrserver
+WorkingDirectory=/var/lib/h96-torrserver
+Environment=H96_TORR_BIND=127.0.0.1
+EnvironmentFile=-/etc/h96-server/torrserver.env
+ExecStart=/usr/local/lib/h96-server/TorrServer --ip ${H96_TORR_BIND} --port 8090 --path /var/lib/h96-torrserver
+Restart=on-failure
+RestartSec=5s
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+MemoryHigh=512M
+MemoryMax=768M
+
+[Install]
+WantedBy=multi-user.target

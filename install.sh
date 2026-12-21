@@ -7,8 +7,8 @@ modules=()
 for arg in "$@"; do
  case "$arg" in
  --apply) apply=1;;
- --base|--docker|--samba|--monitor) modules+=("${arg#--}");;
- --help) echo "Usage: bash install.sh [--base] [--docker] [--samba] [--monitor] [--apply]"; exit 0;;
+ --base|--docker|--samba|--monitor|--cockpit) modules+=("${arg#--}");;
+ --help) echo "Usage: bash install.sh [--base] [--docker] [--samba] [--monitor] [--cockpit] [--apply]"; exit 0;;
  *) echo "Unknown option: $arg" >&2; exit 2;;
  esac
 done
@@ -16,10 +16,11 @@ if (( ${#modules[@]} == 0 )); then modules=(base); fi
 packages=()
 for module in "${modules[@]}"; do
  case "$module" in
- base) packages+=(ca-certificates curl git jq);;
+ base) packages+=(ca-certificates curl git jq python3);;
  docker) packages+=(docker.io);;
  samba) packages+=(samba);;
  monitor) packages+=(htop lm-sensors);;
+ cockpit) packages+=(cockpit);;
  esac
 done
 printf 'Selected modules: %s\n' "${modules[*]}"

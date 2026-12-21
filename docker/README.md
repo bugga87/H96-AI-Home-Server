@@ -1,3 +1,5 @@
 # Services / Службы
-Planned: TorrServer, AdGuard Home, Xray, Samba, monitoring; optional home automation. Use ARM64 images, pinned versions, persistent volumes and LAN-only administrative access. No production Compose stack yet.
-План: TorrServer, AdGuard Home, Xray, Samba, мониторинг; опционально умный дом. ARM64, фиксированные версии, постоянные тома, административный доступ только из доверенной сети. Рабочий Compose пока не подготовлен.
+
+Optional monitoring Compose configuration. Native TorrServer and AdGuard Home units are under ../services/systemd; see [English](../docs/en/services.md) / [Русский](../docs/ru/services.md). No production deployment has been validated.
+
+Опциональный Compose мониторинга. Нативные unit-файлы TorrServer и AdGuard Home — в ../services/systemd; инструкции по ссылкам выше. Эксплуатация пока не подтверждена испытаниями.
