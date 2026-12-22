@@ -238,3 +238,10 @@ id_rsa
 backups/
 private/
 logs/
+
+# Private raw eMMC backup artifacts
+*.img.part
+*.img.checkpoint.json
+*.img.checkpoint.json.tmp
+emmc_SHA256SUMS.txt
+emmc_SHA256SUMS.txt.tmp

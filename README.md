@@ -7,7 +7,7 @@ Experimental headless ARM64 home server for H96 Max M9 (RK3576, target 4/64 GB r
 
 ## Start here
 1. Read the [installation and recovery guide](docs/en/installation.md) and [firmware source notes](firmware/README.md).
-2. Boot from external media if supported; retain a verified recovery path before changing eMMC.
+2. Make a private [read-only eMMC backup](docs/en/emmc-backup.md); boot from external media if supported and retain a verified recovery path before changing eMMC.
 3. Run the [diagnostic tools](docs/en/tools.md) from the repository root.
 4. Complete the [hardware acceptance checklist](docs/en/acceptance.md) before deploying services.
 5. Preview the modular installer with `bash install.sh --base --docker --monitor`. This does not install packages without `--apply`. See the [service guide](docs/en/services.md).
@@ -16,6 +16,7 @@ Experimental headless ARM64 home server for H96 Max M9 (RK3576, target 4/64 GB r
 | Topic | English | Русский |
 |---|---|---|
 | Installation and recovery | [Guide](docs/en/installation.md) | [Инструкция](docs/ru/installation.md) |
+| Android eMMC backup | [Guide](docs/en/emmc-backup.md) | [Инструкция](docs/ru/emmc-backup.md) |
 | Hardware acceptance | [Checklist](docs/en/acceptance.md) | [Проверка](docs/ru/acceptance.md) |
 | Diagnostic tools | [Guide](docs/en/tools.md) | [Инструкция](docs/ru/tools.md) |
 | Server services | [Guide](docs/en/services.md) | [Инструкция](docs/ru/services.md) |

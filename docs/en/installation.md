@@ -11,3 +11,5 @@
 8. Consider internal installation only after checks pass, following the selected image's instructions.
 
 Automated flashing is not implemented. The diagnostic script does not write storage.
+
+For a read-only ADB/Base64 capture on rooted Android, see the [eMMC backup guide](emmc-backup.md). A live image does not replace a validated offline recovery path.
