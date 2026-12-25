@@ -55,3 +55,5 @@ For each mode repeat latency (median and p95), bidirectional throughput, request
 - [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) — DNS filtering.
 
 References are research starting points, not proof of compatibility. Add further projects and discussions only after reviewing original sources, licenses and ARM64 applicability.
+
+[Technical comparison and preflight stage](vpn-research.md).
