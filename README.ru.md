@@ -3,7 +3,7 @@
 
 [![Repository checks](https://github.com/bugga87/H96-AI-Home-Server/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/bugga87/H96-AI-Home-Server/actions/workflows/check.yml)
 
-Экспериментальный домашний ARM64-сервер без постоянного подключения монитора на H96 Max M9 (RK3576, целевая ревизия 4/64 ГБ). Основа — готовая Armbian Debian 13 Minimal; NPU — опциональный модуль. Совместимость оборудования и выполнение нейросетевых моделей пока не подтверждены испытаниями. Готового образа для эксплуатации пока нет.
+Экспериментальный домашний ARM64-сервер без постоянного подключения монитора на H96 Max M9 (RK3576, целевая ревизия 4/64 ГБ). Основа — готовая Armbian Debian 13 Minimal; NPU — опциональный модуль. На одном экземпляре подтверждены удалённое управление и работа Docker-медиасервисов; полная аппаратная приёмка, восстановление и нейросетевые вычисления ещё не подтверждены. Готового образа для эксплуатации пока нет.
 
 ## Начало работы
 1. Изучите [установку и восстановление](docs/ru/installation.md) и [сведения об образах](firmware/README.md).
@@ -26,6 +26,7 @@
 | План развития | [План](docs/ru/roadmap.md) | [Plan](docs/en/roadmap.md) |
 | Внешние исследования | [Каталог](docs/ru/research.md) | [Register](docs/en/research.md) |
 | Сторонние компоненты | [Каталог](docs/ru/components.md) | [Manifest](docs/en/components.md) |
+| Натурные испытания 25.12.2026 | [Результаты](docs/ru/field-test-2026-12-25.md) | [Report](docs/en/field-test-2026-12-25.md) |
 
 ## Структура репозитория
 - [firmware/](firmware/README.md) — источники образов и контрольные суммы.
