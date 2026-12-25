@@ -25,3 +25,10 @@ The reviewed Compose gives the backend privileged mode, host PID/network, Docker
 
 ## Diagnostic stage
 Run `bash scripts/vpn-preflight.sh` on H96. It reads general facts without printing IP addresses, keys or configurations. An unloaded module does not prove lack of kernel support. Inspect live rules, occupied ports and router settings privately; do not publish them. Passing preflight does not authorize deployment.
+
+## Integrated Wi-Fi: dedicated access point
+The owner confirmed integrated Wi-Fi. AP support in the installed driver is unverified. Add a high-priority alternative scenario: TP-Link and the H96 Ethernet interface provide upstream access; the H96 wireless interface provides a dedicated test AP with its own subnet and DHCP bound only to Wi-Fi. Keep the existing TP-Link network unchanged. Define test network failure policy separately and avoid unintended direct egress. Test local media services and AirPlay/mDNS (discovery across subnets is not guaranteed). Wi-Fi does not provide redundancy against failure of the same ISP.
+
+First inspect `iw dev`, `iw list` (AP mode, interface combinations and channels), and `rfkill list` if installed. These are read-only checks. Then separately test hostapd, throughput, stability, temperature and DHCP isolation. Concurrent STA/AP and multiple SSIDs are not guaranteed on one radio. Do not change the live network before validation. Promote xray-wifi-proxy-server to an AP implementation research candidate, but do not execute its installer.
+
+References: [Linux Wireless: modes](https://wireless.docs.kernel.org/en/latest/en/users/documentation/modes.html), [hostapd](https://wireless.docs.kernel.org/en/latest/en/users/documentation/hostapd.html), [H96 Max M9 Armbian discussion](https://forum.armbian.com/topic/49181-h96-max-m9-rk3576-tv-box-2gb16gb-4gb32gb-8g128g/). The exact radio chipset remains unidentified.
