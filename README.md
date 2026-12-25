@@ -41,3 +41,6 @@ Experimental headless ARM64 home server for H96 Max M9 (RK3576, target 4/64 GB r
 
 ## Safety and verification
 Do not flash eMMC until board compatibility and recovery are established. Never commit credentials or private backups. CI checks Bash syntax, documentation file parity and Python unit tests; green CI does not establish hardware compatibility. Project-owned components use GPL-3.0; third-party components retain their original licenses.
+
+## Experimental VPN gateway
+[Architecture and acceptance plan](docs/en/vpn-gateway.md) | [Русский](docs/ru/vpn-gateway.md). Network-wide routing remains unvalidated; live configurations and secrets are not published.
