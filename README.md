@@ -3,7 +3,7 @@
 
 [![Repository checks](https://github.com/bugga87/H96-AI-Home-Server/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/bugga87/H96-AI-Home-Server/actions/workflows/check.yml)
 
-Experimental headless ARM64 home server for H96 Max M9 (RK3576, target 4/64 GB revision), based on an existing Armbian Debian 13 Minimal image with optional NPU acceleration. Hardware compatibility and inference are not yet validated. No production image is available yet.
+Experimental headless ARM64 home server for H96 Max M9 (RK3576, target 4/64 GB revision), based on an existing Armbian Debian 13 Minimal image with optional NPU acceleration. Remote administration and Docker media services have been tested on one device; full hardware acceptance, recovery and inference remain unvalidated. No production image is available yet.
 
 ## Start here
 1. Read the [installation and recovery guide](docs/en/installation.md) and [firmware source notes](firmware/README.md).
@@ -26,6 +26,7 @@ Experimental headless ARM64 home server for H96 Max M9 (RK3576, target 4/64 GB r
 | Roadmap | [Plan](docs/en/roadmap.md) | [План](docs/ru/roadmap.md) |
 | External research | [Register](docs/en/research.md) | [Каталог](docs/ru/research.md) |
 | Third-party components | [Manifest](docs/en/components.md) | [Каталог](docs/ru/components.md) |
+| Field tests 2026-12-25 | [Report](docs/en/field-test-2026-12-25.md) | [Результаты](docs/ru/field-test-2026-12-25.md) |
 
 ## Repository layout
 - [firmware/](firmware/README.md) — firmware sources and checksums.
